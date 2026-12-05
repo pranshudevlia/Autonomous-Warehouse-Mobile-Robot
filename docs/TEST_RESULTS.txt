@@ -1,0 +1,16 @@
+test_all_station_routes_optimal (test_core.TestCore.test_all_station_routes_optimal) ... ok
+test_blocked_or_invalid_goal (test_core.TestCore.test_blocked_or_invalid_goal) ... ok
+test_change_destination_mid_motion (test_core.TestCore.test_change_destination_mid_motion) ... ok
+test_collision_guard (test_core.TestCore.test_collision_guard) ... ok
+test_detour_around_shelf (test_core.TestCore.test_detour_around_shelf) ... ok
+test_empty_path_stops (test_core.TestCore.test_empty_path_stops) ... ok
+test_navigation_all_station_pairs (test_core.TestCore.test_navigation_all_station_pairs) ... ok
+test_sequential_delivery (test_core.TestCore.test_sequential_delivery) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.033s
+
+OK
+
+Scope: standalone Python algorithm, navigation model and collision logic.
+ROS 2 runtime and interactive window were not available in the development environment.
